@@ -24,7 +24,7 @@
 <section class="hero">
   <div class="wrap">
     <h1>Ahmed Almuhanna</h1>
-    <p class="tagline">Final-year Information Systems student (AI &amp; Data Science track) at Prince Sultan University, Riyadh. I build practical software — from a hospital app that shipped to the App Store, to data science projects on air quality and machine learning.</p>
+    <p class="tagline">Information Systems student at Prince Sultan University, Riyadh. I shipped a hospital app to the App Store as my senior project — it won Best Senior Project at PSU's CCIS Expo. A few other things I built are below.</p>
     <div class="links">
       <a class="btn primary" href="#hayat">See the Hayat app →</a>
       <a class="btn" href="https://github.com/ahmim770" target="_blank" rel="noopener">GitHub</a>
@@ -40,11 +40,10 @@
         <div class="eyebrow">Featured Project · Live on the App Store · 🏆 Best Senior Project, PSU CCIS Expo 2026</div>
         <h3>Hayat (حياة) — Unified Hospital App</h3>
         <p>
-          Hayat connects hospitals across Riyadh into one mobile platform. Patients can search hospitals,
-          view available doctors, and book appointments without juggling separate hospital systems — plus
-          an AI assistant that takes symptoms in Arabic or English and recommends the right specialty and
-          doctor. The app also brings together pharmacy access, lab results, prescriptions, and vaccination
-          records, with built-in emergency support for fast access when it matters most.
+          Hayat puts hospitals across Riyadh into one app. Search hospitals and doctors, book an
+          appointment, or describe your symptoms in Arabic or English to Morafiq — it figures out which
+          specialty you need and can book it for you. Pharmacy, lab results, prescriptions, and
+          vaccination records all live in the same place, plus a dedicated emergency screen.
         </p>
         <p>
           Built as my senior project (IS499) with a team of four, supervised by Dr. Omaia Al-Omari. My role
@@ -54,7 +53,7 @@
         <div>
           <span class="badge">Swift / SwiftUI</span>
           <span class="badge">iOS</span>
-          <span class="badge">AI Symptom Assistant</span>
+          <span class="badge">RAG AI Assistant</span>
           <span class="badge">Team of 4</span>
         </div>
         <div class="cta">
@@ -77,21 +76,19 @@
 <section id="projects">
   <div class="wrap">
     <h2>Other Projects</h2>
-    <p class="lead">Coursework and team projects from my Information Systems degree at PSU. Each has its own repo.</p>
+    <p class="lead">A few other things from my degree — each has its own repo.</p>
     <div class="grid">
 
       <div class="card">
         <h3>Hayat — Web Platform</h3>
         <p class="desc">
-          The web-based companion to Hayat, built for my Web Design course (IS311): a patient/doctor/admin
-          portal with login, profiles, and a MySQL-backed appointment system, plus a Node.js/Express API
-          layer added in a later phase.
+          The web version of Hayat, built for a web design course: hospital search, appointment booking,
+          and a MySQL-backed Node.js API with real auth (bcrypt + JWT).
         </p>
         <div>
           <span class="badge">Node.js</span>
-          <span class="badge">Express</span>
           <span class="badge">MySQL</span>
-          <span class="badge">HTML/CSS</span>
+          <span class="badge">Auth</span>
         </div>
         <div class="files">
           <a href="https://github.com/ahmim770/hayat-web" target="_blank" rel="noopener">View on GitHub →</a>
@@ -101,15 +98,13 @@
       <div class="card">
         <h3>Air Quality &amp; Weather Analysis — Riyadh</h3>
         <p class="desc">
-          A data science project (CS316) studying how weather (humidity, temperature, rainfall) relates to
-          PM10 air pollution in Riyadh, using data from OpenAQ, NASA, the EPA, and ESA. Includes data
-          cleaning, exploratory analysis, and regression/classification models to find predictive patterns.
+          PM10 in Riyadh tracked humidity, but 7 months of data wasn't enough to trust it — so I tested
+          the same pattern against five U.S. states. It held up everywhere: humidity alone explains
+          almost half of what a Random Forest model needs to predict PM10.
         </p>
         <div>
           <span class="badge">Python</span>
-          <span class="badge">Pandas</span>
-          <span class="badge">Machine Learning</span>
-          <span class="badge">EDA</span>
+          <span class="badge">Random Forest</span>
         </div>
         <div class="files">
           <a href="https://github.com/ahmim770/air-quality-riyadh" target="_blank" rel="noopener">View on GitHub →</a>
@@ -119,14 +114,12 @@
       <div class="card">
         <h3>Course Registration System</h3>
         <p class="desc">
-          A database design project (IS241) modeling a full course-registration system: students, courses,
-          instructors, departments, classrooms, and enrollment records, with EER diagrams and a relational
-          schema covering all business rules and constraints.
+          A full EER-to-relational design for a university course system — five entities, every
+          relationship and constraint mapped out.
         </p>
         <div>
           <span class="badge">Database Design</span>
           <span class="badge">EER Modeling</span>
-          <span class="badge">SQL</span>
         </div>
         <div class="files">
           <a href="https://github.com/ahmim770/course-registration-system" target="_blank" rel="noopener">View on GitHub →</a>
@@ -136,13 +129,11 @@
       <div class="card">
         <h3>Hospital Appointment System — Project Management Plan</h3>
         <p class="desc">
-          A full Agile project management plan for a phone-based hospital appointment system, covering
-          scope, schedule, WBS, risk, staffing, and cost management — written to make appointment booking
-          accessible for patients without internet access or comfort with digital tools.
+          An Agile plan for a phone-based hospital booking system: $14,000 budget, five risk
+          mitigations, a 99% uptime target.
         </p>
         <div>
           <span class="badge">Agile</span>
-          <span class="badge">Project Planning</span>
           <span class="badge">Risk Management</span>
         </div>
         <div class="files">
@@ -153,14 +144,12 @@
       <div class="card">
         <h3>Multithreaded Array Sum — Speedup &amp; Efficiency</h3>
         <p class="desc">
-          A CS330 parallel computing benchmark: sum the cubes of a large array using 1, 2, 4, 6, and 8
-          Java threads, then measure speedup and efficiency against a verified single-threaded baseline.
-          Achieved 3.86× speedup at 8 threads on 30M elements.
+          Java benchmark comparing 1 to 8 threads on a 30M-element sum — 3.86× faster at 8 threads,
+          with the efficiency cost that comes with it.
         </p>
         <div>
           <span class="badge">Java</span>
           <span class="badge">Multithreading</span>
-          <span class="badge">Performance Benchmarking</span>
         </div>
         <div class="files">
           <a href="https://github.com/ahmim770/multithreaded-array-sum" target="_blank" rel="noopener">View on GitHub →</a>
@@ -175,23 +164,13 @@
   <div class="wrap">
     <h2>About</h2>
     <p class="lead" style="max-width:640px;">
-      I'm a final-year Information Systems student (AI &amp; Data Science track) at Prince Sultan University
-      in Riyadh, expecting to complete coursework in December 2026, with hands-on experience building
-      data-driven solutions, dashboards, and machine learning models on real-world datasets. I built and
-      published Hayat, an AI-powered healthcare app featuring a Retrieval-Augmented Generation (RAG)
-      assistant, which was awarded <strong>Best Senior Project at the PSU CCIS Expo 2026</strong>. I'm a
-      member of the PSU AI Club, and I'm seeking an internship in data analytics, data collection, or data
-      operations. I work comfortably in both Arabic (native) and English (proficient).
+      I'm a final-year Information Systems student (AI &amp; Data Science) at PSU, graduating December
+      2026. Most of what's above came out of coursework, but Hayat is the one I actually shipped — I'm
+      now looking for an internship in data analytics or data operations.
     </p>
-    <p class="lead" style="max-width:640px; margin-top:-14px;">
-      <strong>Certifications:</strong> Systems Security Certified Practitioner (SSCP, ISC2) ·
-      Fundamentals of Project Management (Johns Hopkins University) · Ethics, Technology, and Engineering
-      (Eindhoven University of Technology) · Artificial Intelligence Concepts and Advanced Applications
-      (SDAIA) · Google Data Analytics (Google)
-    </p>
-    <p class="lead" style="max-width:640px; margin-top:-14px;">
-      <strong>Technical skills:</strong> Java, Python, SQL, Swift, Machine Learning, RAG, NLP, Data
-      Analysis, Pandas, NumPy, Power BI, Git/GitHub, Xcode, n8n, Firebase, Vector Databases
+    <p class="lead" style="max-width:640px;">
+      Certified in security (SSCP), project management (Johns Hopkins), and data analytics (Google). I
+      work in Python, SQL, Java, Swift, and Power BI, and I'm equally comfortable in Arabic and English.
     </p>
   </div>
 </section>
@@ -199,7 +178,7 @@
 <footer id="contact">
   <div class="wrap">
     <p>Riyadh, Saudi Arabia · <a href="https://github.com/ahmim770" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/ahmed-almuhanna-4a17361b9/" target="_blank" rel="noopener">LinkedIn</a></p>
-    <p>© 2026 Ahmed Almuhanna. Built with plain HTML/CSS, hosted on GitHub Pages.</p>
+    <p>© 2026 Ahmed Almuhanna</p>
   </div>
 </footer>
 
