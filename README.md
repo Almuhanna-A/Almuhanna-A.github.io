@@ -13,5 +13,6 @@ Each project has its own repository:
 - [air-quality-riyadh](https://github.com/ahmim770/air-quality-riyadh) — Air Quality & Weather Analysis, Riyadh (CS316)
 - [course-registration-system](https://github.com/ahmim770/course-registration-system) — Course Registration System (IS241)
 - [hospital-appointment-pm](https://github.com/ahmim770/hospital-appointment-pm) — Hospital Appointment System, Project Management Plan
+- [multithreaded-array-sum](https://github.com/ahmim770/multithreaded-array-sum) — Java multithreading benchmark (CS330)
 
 This repo (`ahmim770.github.io`) only holds the portfolio landing page (`index.html`, `style.css`) that links out to all of the above.
